@@ -1,0 +1,6 @@
+site/
+setup/out/
+*.exe
+dl/
+sw.js
+files.txt
