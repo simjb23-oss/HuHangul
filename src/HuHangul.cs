@@ -35,7 +35,7 @@ static class HuHangul
         Directory.CreateDirectory(prof);
         string br = FindBrowser();
         if (br == null) { Process.Start(url); Thread.Sleep(int.MaxValue); return; }
-        ProcessStartInfo psi = new ProcessStartInfo(br, "--app=" + url + " --user-data-dir=\"" + prof + "\" --no-first-run --no-default-browser-check --lang=ko --window-size=1280,860");
+        ProcessStartInfo psi = new ProcessStartInfo(br, "--app=" + url + " --user-data-dir=\"" + prof + "\" --host-resolver-rules=\"MAP * ~NOTFOUND , EXCLUDE 127.0.0.1\" --no-first-run --no-default-browser-check --lang=ko --window-size=1280,860");
         psi.UseShellExecute = false;
         Process p = Process.Start(psi);
         // 창을 닫으면 끝낸다. Edge 가 다른 프로세스에 일을 넘기고 먼저 끝나는 일이 있어, 이 프로필을 쓰는 브라우저가 남았는지 직접 본다.
