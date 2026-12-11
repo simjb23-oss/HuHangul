@@ -1,5 +1,5 @@
 ; 휴한글 설치 마법사 (Inno Setup 6) — ISCC setup.iss   (한국어 · English · 中文)
-#define Ver "1.1"
+#define Ver "1.2"
 
 [Setup]
 AppId={{7B2E4D90-5C1A-4F83-9E66-2A0D17C3B5F4}
